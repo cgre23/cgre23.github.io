@@ -1,0 +1,13 @@
+main:
+  - title: "About"
+    url: /cv/
+  - title: "Skills"
+    url: /skills/
+  - title: "Publications"
+    url: /publications/
+  - title: "Projects"
+    url: /tools/
+  - title: "Outreach"
+    url: /outreach/
+  - title: "Contact"
+    url: /contact/

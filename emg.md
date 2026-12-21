@@ -1,11 +1,9 @@
 ---
-layout: page
-title: 	Using Neural Networks for Simultaneous and Proportional Estimation of Upper Arm Kinematics
+layout: single
+title: Using Neural Networks for Simultaneous and Proportional Estimation of Upper Arm Kinematics
 permalink: /emg/
 description: Machine Learning
-tags: [Jekyll, theme, responsive, blog, template]
-image:
-  feature:
+
 ---
 Supervisor: Dr. Tracey Camilleri (University of Malta)\
 Co-supervisor: Dr. Marvin Bugeja (University of Malta)

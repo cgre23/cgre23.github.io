@@ -1,9 +1,8 @@
 ---
-layout: home2
+layout: single
 permalink: /outreach/
 title: Outreach
 description: Science communication, public engagement, and outreach activities by Christian Grech including conferences, talks, and CERN tours
-tags: [outreach]
 modified: 19-12-2024
 comments: false
 ---
@@ -13,7 +12,6 @@ Sharing my work as well as general scientific knowledge with the public is a big
 ### 2023
 * Invited to present a lecture at Hochschule Darmstadt on Machine Learning: Performance Metrics and Applications for Smart Cities.
 * Participated in the [SPIE Optics and Optoelectronics conference](https://spie.org/conferences-and-exhibitions/optics-and-optoelectronics) in Prague, where I presented my work as a contributed talk.
-
 
 ### 2022
 * Participated in the [International Particle Accelerator conference](https://www.ipac22.org) in Bangkok, where I presented my work in the organized poster session.

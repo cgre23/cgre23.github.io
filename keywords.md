@@ -1,11 +1,9 @@
 ---
-layout: post
+layout: single
 title: Keyword Extraction from the OPEN-AIRE journal database
 permalink: /keywords/
 description: Natural Language Processing
-tags: [Jekyll, theme, responsive, blog, template]
-image:
-  feature:
+
 ---
 <br>**Project description**
 

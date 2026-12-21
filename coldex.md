@@ -1,11 +1,9 @@
 ---
-layout: page
-title: 	COLDEX New Data Acquisition Framework
+layout: single
+title: COLDEX New Data Acquisition Framework
 permalink: /coldex/
 description: Magnetic measurements
-tags: [Jekyll, theme, responsive, blog, template]
-image:
-  feature:
+
 ---
 Supervisor: Dr. Roberto Salemme (CERN)\
 Co-supervisor: Cristovao Barreto (CERN)
