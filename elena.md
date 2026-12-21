@@ -1,11 +1,9 @@
 ---
-layout: page
+layout: single
 title: The Development and Optimisation of the B-train System for the ELENA ring
 permalink: /elena/
 description: Magnetic measurements
-tags: [Jekyll, theme, responsive, blog, template]
-image:
-  feature:
+
 ---
 Supervisor: Dr. Nicholas Sammut (University of Malta)\
 Co-supervisor: Dr. Marco Buzio (CERN)

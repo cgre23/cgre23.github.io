@@ -1,9 +1,8 @@
 ---
-layout: home2
+layout: single
 permalink: /tools/
 title: Projects
 description: Software engineering and research projects including a commercial quantum sensing device UI, X-ray self-seeding at EuXFEL, ELENA B-train system at CERN, and NLP applications
-tags: [projects]
 modified: 21-12-2026
 comments: false
 ---
@@ -17,7 +16,7 @@ comments: false
   <!-- Quantum Diamonds Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #0f172a 0%, #334155 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-desktop" style="margin-right: 0.5em;"></i> Quantum Sensing
+      <i class="fas fa-desktop" style="margin-right: 0.5em;"></i> Quantum Sensing
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">Quantum Sensing Device UI</h3>
@@ -35,7 +34,7 @@ comments: false
   <!-- EUXFEL Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-flask" style="margin-right: 0.5em;"></i> X-Ray ML
+      <i class="fas fa-flask" style="margin-right: 0.5em;"></i> X-Ray ML
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">Machine Learning at EuXFEL</h3>
@@ -52,7 +51,7 @@ comments: false
   <!-- ELENA Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-magnet" style="margin-right: 0.5em;"></i> ELENA
+      <i class="fas fa-magnet" style="margin-right: 0.5em;"></i> ELENA
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">B-train System at CERN</h3>
@@ -70,7 +69,7 @@ comments: false
   <!-- Keywords NLP Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-file-text" style="margin-right: 0.5em;"></i> NLP
+      <i class="fas fa-file-lines" style="margin-right: 0.5em;"></i> NLP
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">Keyword Extraction</h3>
@@ -87,7 +86,7 @@ comments: false
   <!-- COLDEX Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-dashboard" style="margin-right: 0.5em;"></i> COLDEX
+      <i class="fas fa-gauge" style="margin-right: 0.5em;"></i> COLDEX
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">Data Acquisition Framework</h3>
@@ -104,7 +103,7 @@ comments: false
   <!-- EMG Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
     <div style="height: 200px; background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
-      <i class="fa fa-line-chart" style="margin-right: 0.5em;"></i> Neural Nets
+      <i class="fas fa-chart-line" style="margin-right: 0.5em;"></i> Neural Nets
     </div>
     <div style="padding: 1.5em;">
       <h3 style="margin-top: 0;">EMG Neural Networks</h3>

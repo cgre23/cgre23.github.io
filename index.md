@@ -1,20 +1,15 @@
 ---
-layout: home2
-title: Welcome!
+layout: single
+title: "Senior Software Engineer & Researcher"
 description: "Christian Grech's website"
 tags: [Jekyll, theme, responsive, blog, template]
 ---
 
-<div class="hero-section">
-  <h2 class="hero-title">Senior Software Engineer & Researcher</h2>
-  <p class="hero-subtitle">Specializing in engineering software for scientific instrumentation and quantum sensing</p>
-</div>
+<p class="hero-subtitle">Specializing in engineering software for scientific instrumentation and quantum sensing</p>
 
 ## About Me
 
 I am a Senior Software Engineer at **Quantum Diamonds GmbH**, developing software for quantum sensing devices used in semiconductor chip failure analysis. As a full-stack engineer, I built the PyQt user interface for the first commercial quantum sensing device of its kind, scaling it across the integrated hardware devices and improving the day-to-day experience of failure analysis engineers. I also work on backend features such as automatic measurement optimization, release testing and user feedback, in close collaboration with product designers.
-
-<br>
 
 Previously, I spent three years as a Postdoctoral Researcher at **DESY**, applying machine learning algorithms for virtual diagnostics of the European XFEL. I earned my PhD from the **University of Malta** in collaboration with **CERN**, where I developed real-time machine learning models for predicting magnetic fields in the ELENA synchrotron used for antimatter research.
 

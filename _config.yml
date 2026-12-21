@@ -1,67 +1,82 @@
-title: Christian Grech's Web Page
-description:      Welcome to my site.
-# Your site's domain goes here. Leave localhost server or blank when working locally.
-url:              https://cgre23.github.io
+# Theme: Minimal Mistakes 4 (https://mmistakes.github.io/minimal-mistakes/)
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default"
 
-# Owner/author information
-owner:
-  name:           Christian Grech
-  avatar:         profile-photo.png
-  bio:            Senior Software Engineer at <a href="https://www.qd-st.com/"><b>Quantum Diamonds GmbH</b></a>.
-  location:       Germany
-  email:          chrisgre23@gmail.com
+# Site settings
+locale: "en-US"
+title: "Christian Grech"
+name: "Christian Grech"
+description: "Senior Software Engineer building software for scientific instrumentation and quantum sensing."
+url: "https://cgre23.github.io"
+baseurl: ""
+repository: "cgre23/cgre23.github.io"
+logo: # path of logo image to display in the masthead
+search: false
 
-  # Social networking links are used in author-bio sidebar. Update and remove as you like.
-  #twitter:
-  linkedin: christian-grech-phd-77650897
-  google_scholar: K2E3X4cAAAAJ
-#  google_plus: 113718226018314522413
-  github: cgre23
-# Analytics and webmaster tools stuff goes here
-#google_analytics: UA-52736040-1
-#google_verify:
-# https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-bing_verify:
+# Site author (shown in the sidebar)
+author:
+  name: "Christian Grech"
+  avatar: "/images/profile-photo.png"
+  bio: "Senior Software Engineer at [Quantum Diamonds GmbH](https://www.qd-st.com/)"
+  location: "Munich, Germany"
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:chrisgre23@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/christian-grech-phd-77650897"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/cgre23"
+    - label: "Google Scholar"
+      icon: "ai ai-fw ai-google-scholar-square"
+      url: "https://scholar.google.com/citations?user=K2E3X4cAAAAJ"
 
-# Links to include in top navigation
-# For external links add external: true
-links:
-  - title: About
-    url: /cv/
-  - title: Skills
-    url: /skills/
-  - title: Publications
-    url: /publications/
-  - title: Projects
-    url: /tools/
-  - title: Outreach
-    url: /outreach/
-  - title: Contact
-    url: /contact/
+footer:
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/christian-grech-phd-77650897"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/cgre23"
+    - label: "Google Scholar"
+      icon: "ai ai-fw ai-google-scholar-square"
+      url: "https://scholar.google.com/citations?user=K2E3X4cAAAAJ"
 
-# http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-#timezone:    Europe/Zurich
-#future:      true
-#pygments:    true
+# Build settings
+markdown: kramdown
 highlighter: rouge
-markdown:    kramdown
-
-# https://github.com/mojombo/jekyll/wiki/Permalinks
-permalink:   /:categories/:title/
+permalink: /:categories/:title/
+timezone: Europe/Berlin
 
 kramdown:
+  input: GFM
   auto_ids: true
   footnote_nr: 1
   entity_output: as_char
   toc_levels: 1..6
-  enable_coderay: false
   syntax_highlighter: rouge
-  syntax_highlighter_opts:
-    line_numbers:
-    line_numbers_start: 1
-    tab_width: 4
-    bold_every: 10
-    css: class
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-remote-theme
 
 include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules", "Gemfile", "Gemfile.lock", "LICENSE", "README.md"]
+exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "*.sublime-project", "*.sublime-workspace", "test", "spec", "Gruntfile.js", "package.json", "node_modules", "Gemfile", "Gemfile.lock", "LICENSE", "README.md", "vendor", ".claude"]
+
+# Every page gets the author sidebar and no comments, share buttons or reading time
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      read_time: false
+      share: false
+      comments: false
+      related: false

@@ -1,9 +1,8 @@
 ---
-layout: home2
+layout: single
 permalink: /skills/
 title: Skills
 description: Technical skills including Python, machine learning, cloud computing (GCP, AWS), data engineering, and scientific instrumentation
-tags: [skills]
 modified: 21-12-2026
 comments: false
 ---
@@ -113,5 +112,4 @@ Throughout my career in academia and industry, I have developed expertise across
 * Quantum sensing technologies
 * Semiconductor failure analysis
 * X-ray optics and spectroscopy
-
 

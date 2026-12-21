@@ -1,11 +1,9 @@
 ---
-layout: post
+layout: single
 title: Machine Learning Techniques for Bragg Crystal Energy Calibration
 permalink: /euxfel/
 description: Machine Learning
-tags: [Jekyll, theme, responsive, blog, template]
-image:
-  feature:
+
 ---
 Other Participants: Marc Guetg, Gianluca Aldo Geloni <br>
 

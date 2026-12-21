@@ -1,0 +1,130 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* Site-specific styles carried over from the old theme */
+
+.publications ul { list-style: none; margin-left: 0; padding-left: 0; }
+div.noshow { display: none; }
+div.bibtex { margin: 1.2em 0 1em; border: 1px solid silver; padding: 0 1em; background: #ffffee; }
+div.bibtex pre { font-size: 75%; overflow: auto; }
+
+/* Publication list improvements */
+.publications li {
+  padding: 1em;
+  margin-bottom: 1em;
+  background: #f9fafb;
+  border-left: 3px solid #2563eb;
+  border-radius: 4px;
+}
+
+/* Homepage Hero Section */
+.hero-section {
+  margin-bottom: 2em;
+}
+
+.hero-title {
+  font-size: 2.5em;
+  margin-bottom: 0.5em;
+  color: #1f2937;
+}
+
+.hero-subtitle {
+  font-size: 1.2em;
+  color: #6b7280;
+  margin-bottom: 1.5em;
+}
+
+/* Expertise Grid */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1em;
+  margin: 1.5em 0;
+}
+
+.expertise-card {
+  padding: 1em;
+  background: #f9fafb;
+  border-radius: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.expertise-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.expertise-card-ml {
+  border-left: 3px solid #2563eb;
+}
+
+.expertise-card-ml strong {
+  color: #2563eb;
+}
+
+.expertise-card-software {
+  border-left: 3px solid #10b981;
+}
+
+.expertise-card-software strong {
+  color: #10b981;
+}
+
+.expertise-card-data {
+  border-left: 3px solid #f59e0b;
+}
+
+.expertise-card-data strong {
+  color: #f59e0b;
+}
+
+.expertise-card-scientific {
+  border-left: 3px solid #06b6d4;
+}
+
+.expertise-card-scientific strong {
+  color: #06b6d4;
+}
+
+/* Call-to-Action Section */
+.cta-section {
+  text-align: center;
+  margin-top: 2em;
+  padding: 2em;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  color: white;
+}
+
+.cta-section h3 {
+  color: white;
+  margin-bottom: 0.5em;
+}
+
+.cta-section p {
+  margin-bottom: 1em;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 0.75em 2em;
+  background: white;
+  color: #667eea;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  color: #667eea;
+}
+
