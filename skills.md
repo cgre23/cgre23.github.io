@@ -4,18 +4,28 @@ permalink: /skills/
 title: Skills
 description: Technical skills including Python, machine learning, cloud computing (GCP, AWS), data engineering, and scientific instrumentation
 tags: [skills]
-modified: 19-12-2024
+modified: 21-12-2026
 comments: false
 ---
 
 ## Technical Skills Overview
 
-Throughout my career in academia and industry, I have developed expertise across multiple domains including machine learning, software engineering, data engineering, and scientific computing.
+Throughout my career in academia and industry, I have developed expertise across multiple domains including software engineering, machine learning, data engineering, and scientific computing.
+
+### Current Core Skills
+
+* **Python** - Primary language for application, backend and scientific software
+* **C++** - Performance-critical and hardware-facing software
+* **Design Patterns & Software Architecture** - Building maintainable, scalable applications
+* **CI/CD & Release Testing** - Automated builds, testing and release processes
+* **GUI Development (PyQt/Qt)** - User interfaces for scientific and commercial instruments
+* **Product Collaboration** - Working with product designers and user feedback
 
 ### Programming Languages
 
 **Proficient (5+ years):**
-* Python - Primary language for ML, data analysis, and scientific computing
+* Python - Primary language for applications, ML, data analysis, and scientific computing
+* C++ - Application and hardware-facing software
 * MATLAB - Numerical computing and signal processing
 * C - System-level programming and embedded applications
 
@@ -69,17 +79,17 @@ Throughout my career in academia and industry, I have developed expertise across
 **AWS (equivalent services):**
 * EC2, Elastic Beanstalk, RDS, Redshift, S3, Data Pipeline, EKS
 
-**Certifications:**
-* Google Cloud Professional Data Engineer
-* Google Cloud Associate Cloud Engineer
+**Past certifications:**
+* Google Cloud Professional Data Engineer and Associate Cloud Engineer (no longer current)
 
 ### Software Development Tools
 
 **Development:**
 * Git - Version control and collaboration
+* CI/CD pipelines - Automated testing and releases
 * Docker - Containerization
 * Jupyter Notebook - Interactive development
-* Qt, PyQt5 - GUI application development
+* Qt, PyQt - GUI application development
 
 **Scientific & Engineering:**
 * LabVIEW - Data acquisition and instrumentation

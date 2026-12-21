@@ -2,17 +2,35 @@
 layout: home2
 permalink: /tools/
 title: Projects
-description: Machine learning and research projects including X-ray self-seeding at EuXFEL, ELENA B-train system at CERN, and NLP applications
+description: Software engineering and research projects including a commercial quantum sensing device UI, X-ray self-seeding at EuXFEL, ELENA B-train system at CERN, and NLP applications
 tags: [projects]
-modified: 19-12-2024
+modified: 21-12-2026
 comments: false
 ---
 
 <div style="margin-bottom: 2em;">
-  <p>Here are some of the research and development projects I've worked on across machine learning, scientific instrumentation, and data engineering.</p>
+  <p>Here are some of the products and research projects I've worked on across software engineering, machine learning, scientific instrumentation, and data engineering.</p>
 </div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5em; margin: 2em 0;">
+
+  <!-- Quantum Diamonds Project Card -->
+  <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">
+    <div style="height: 200px; background: linear-gradient(135deg, #0f172a 0%, #334155 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; font-weight: bold;">
+      <i class="fa fa-desktop" style="margin-right: 0.5em;"></i> Quantum Sensing
+    </div>
+    <div style="padding: 1.5em;">
+      <h3 style="margin-top: 0;">Quantum Sensing Device UI</h3>
+      <p style="color: #6b7280; margin-bottom: 1em;">Full-stack software for the first commercial quantum sensing device for semiconductor failure analysis</p>
+      <div style="margin-bottom: 1em;">
+        <span style="display: inline-block; background: #e2e8f0; color: #334155; padding: 0.25em 0.75em; border-radius: 12px; font-size: 0.85em; margin-right: 0.5em;">Python</span>
+        <span style="display: inline-block; background: #e2e8f0; color: #334155; padding: 0.25em 0.75em; border-radius: 12px; font-size: 0.85em; margin-right: 0.5em;">PyQt</span>
+        <span style="display: inline-block; background: #e2e8f0; color: #334155; padding: 0.25em 0.75em; border-radius: 12px; font-size: 0.85em; margin-right: 0.5em;">C++</span>
+        <span style="display: inline-block; background: #e2e8f0; color: #334155; padding: 0.25em 0.75em; border-radius: 12px; font-size: 0.85em;">CI/CD</span>
+      </div>
+      <a href="/quantum-diamonds/" style="color: #334155; font-weight: bold;">View Project →</a>
+    </div>
+  </div>
 
   <!-- EUXFEL Project Card -->
   <div style="background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 4px 16px rgba(0,0,0,0.15)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 8px rgba(0,0,0,0.1)'">

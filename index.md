@@ -12,7 +12,7 @@ tags: [Jekyll, theme, responsive, blog, template]
 
 ## About Me
 
-I am a Senior Software Engineer at **Quantum Diamonds GmbH**, developing cutting-edge software for quantum sensing devices used in semiconductor chip failure analysis. My work bridges machine learning, sensors, and instrumentation to solve complex scientific and engineering challenges.
+I am a Senior Software Engineer at **Quantum Diamonds GmbH**, developing software for quantum sensing devices used in semiconductor chip failure analysis. As a full-stack engineer, I built the PyQt user interface for the first commercial quantum sensing device of its kind, scaling it across the integrated hardware devices and improving the day-to-day experience of failure analysis engineers. I also work on backend features such as automatic measurement optimization, release testing and user feedback, in close collaboration with product designers.
 
 <br>
 
@@ -31,10 +31,6 @@ Previously, I spent three years as a Postdoctoral Researcher at **DESY**, applyi
     <h2 style="font-size: 2.5em; margin: 0; color: white;">5+</h2>
     <p style="margin: 0.5em 0 0 0; opacity: 0.9;">Major Projects</p>
   </div>
-  <div class="stat-card" style="padding: 1.5em; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); border-radius: 8px; color: white;">
-    <h2 style="font-size: 2.5em; margin: 0; color: white;">2</h2>
-    <p style="margin: 0.5em 0 0 0; opacity: 0.9;">GCP Certifications</p>
-  </div>
 </div>
 
 ## Core Expertise
@@ -46,7 +42,7 @@ Previously, I spent three years as a Postdoctoral Researcher at **DESY**, applyi
   </div>
   <div class="expertise-card expertise-card-software">
     <strong>Software Development</strong><br>
-    Python, Java, C, Qt, Application Development
+    Python, C++, Design Patterns, CI/CD, PyQt
   </div>
   <div class="expertise-card expertise-card-data">
     <strong>Data Engineering</strong><br>
@@ -59,6 +55,9 @@ Previously, I spent three years as a Postdoctoral Researcher at **DESY**, applyi
 </div>
 
 ## Featured Projects
+
+### [Quantum Sensing Device User Interface](/quantum-diamonds/)
+Built the PyQt user interface and backend features, including automatic measurement optimization and release testing, for the first commercial quantum sensing device for semiconductor failure analysis at Quantum Diamonds.
 
 ### [Machine Learning for X-Ray Self-Seeding](/euxfel/)
 Applied ML classifiers and computer vision techniques for Bragg crystal energy calibration at the European XFEL, achieving 68% extraction rate with low false positives using the Hough Transform method.

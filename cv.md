@@ -8,19 +8,19 @@ modified: 21-12-2026
 comments: false
 ---
 
-Christian Grech is a Computer Scientist with a PhD in Information and Communications Technology and a Bachelor's degree in Electrical and Electronics Engineering, achieving First Class Honors. He has a strong specialization in algorithms, data structures, modeling, and machine learning.
+Christian Grech is a Senior Software Engineer at Quantum Diamonds GmbH in Munich, where he has worked since 2024 and was promoted to Senior Software Engineer in August 2026. As a full-stack engineer, he built the PyQt user interface for the first commercial quantum sensing device of its kind, scaling it across the integrated hardware devices and improving the working experience of failure analysis engineers. He also works on backend features including automatic measurement optimization, release testing and user feedback, and collaborates closely with product designers.
 
 <br>
 
-Christian's coding skills include Python, C, Java, and R, while he also has expertise in MySQL, Elasticsearch, Pytorch, Pandas, AWS, Google Cloud, Logstash, Git, Docker, and Jupyter Notebook. He is certified as a Google Cloud Professional Data Engineer and Associate Cloud Engineer.
+Christian is a Computer Scientist with a PhD in Information and Communications Technology and a Bachelor's degree in Electrical and Electronics Engineering, achieving First Class Honors. He has a strong specialization in algorithms, data structures, modeling, and machine learning.
 
 <br>
 
-Christian is currently a Senior Software Engineer at Quantum Diamonds GmbH in Munich, a role he has held since August 2026 after joining the company as a Software Engineer in 2024.
+Christian's current core skills are Python, C++, software design patterns and CI/CD, alongside GUI development with PyQt. Earlier in his career he also worked extensively with C, Java, R, PyTorch, Pandas, SQL databases, Elasticsearch, Docker and cloud platforms (AWS and Google Cloud).
 
 <br>
 
-Christian's professional experience also includes working at Deutsches Elektronen-Synchrotron DESY as a Postdoctoral Researcher, where he applied machine learning models for the virtual diagnostics of a free electron laser machine, utilized computer vision techniques to extract information from images, and created user-interfaces using PyQt to allow users to make use of machine learning models.
+Before Quantum Diamonds, Christian's professional experience included working at Deutsches Elektronen-Synchrotron DESY as a Postdoctoral Researcher, where he applied machine learning models for the virtual diagnostics of a free electron laser machine, utilized computer vision techniques to extract information from images, and created user-interfaces using PyQt to allow users to make use of machine learning models.
 
 <br>
 
