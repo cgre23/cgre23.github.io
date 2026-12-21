@@ -2,9 +2,9 @@
 layout: cv
 permalink: /cv/
 title: About
-description: Christian Grech - Software Engineer and Machine Learning Researcher with PhD in ICT, specializing in scientific instrumentation and quantum sensing
+description: Christian Grech - Senior Software Engineer and Machine Learning Researcher with PhD in ICT, specializing in scientific instrumentation and quantum sensing
 tags: [about]
-modified: 19-12-2024
+modified: 21-12-2026
 comments: false
 ---
 
@@ -16,7 +16,11 @@ Christian's coding skills include Python, C, Java, and R, while he also has expe
 
 <br>
 
-Christian's professional experience includes working at Deutsches Elektronen-Synchrotron DESY as a Postdoctoral Researcher, where he applied machine learning models for the virtual diagnostics of a free electron laser machine, utilized computer vision techniques to extract information from images, and created user-interfaces using PyQt to allow users to make use of machine learning models.
+Christian is currently a Senior Software Engineer at Quantum Diamonds GmbH in Munich, a role he has held since August 2026 after joining the company as a Software Engineer in 2024.
+
+<br>
+
+Christian's professional experience also includes working at Deutsches Elektronen-Synchrotron DESY as a Postdoctoral Researcher, where he applied machine learning models for the virtual diagnostics of a free electron laser machine, utilized computer vision techniques to extract information from images, and created user-interfaces using PyQt to allow users to make use of machine learning models.
 
 <br>
 
@@ -51,7 +55,8 @@ Christian is proficient in English, Maltese and learning German. He has been rec
 
 ### Work Experience
 
-- Software Engineer at **Quantum Diamonds GmbH**, Munich (2024 - current)
+- Senior Software Engineer at **Quantum Diamonds GmbH**, Munich (Aug. 2026 - current)
+- Software Engineer at **Quantum Diamonds GmbH**, Munich (2024 - Jul. 2026)
 - Postdoctoral Researcher at **DESY**, Hamburg (2021 - 2024)
 - NLP Data Scientist (Part-time) at **Omni Iota Science**, Remote (2022 - 2024)
 - Data Engineer at **Gamesys Ltd.**, Malta (2020 - 2021)

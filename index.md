@@ -6,13 +6,13 @@ tags: [Jekyll, theme, responsive, blog, template]
 ---
 
 <div class="hero-section">
-  <h2 class="hero-title">Software Engineer & Researcher</h2>
+  <h2 class="hero-title">Senior Software Engineer & Researcher</h2>
   <p class="hero-subtitle">Specializing in engineering software for scientific instrumentation and quantum sensing</p>
 </div>
 
 ## About Me
 
-I am a Software Engineer at **Quantum Diamonds GmbH**, developing cutting-edge software for quantum sensing devices used in semiconductor chip failure analysis. My work bridges machine learning, sensors, and instrumentation to solve complex scientific and engineering challenges.
+I am a Senior Software Engineer at **Quantum Diamonds GmbH**, developing cutting-edge software for quantum sensing devices used in semiconductor chip failure analysis. My work bridges machine learning, sensors, and instrumentation to solve complex scientific and engineering challenges.
 
 <br>
 
